@@ -61,7 +61,6 @@ Are you tired of manually editing your GitHub profile or missing out on the amaz
 
 
 
-https://user-images.githubusercontent.com/54520907/173442002-dafc63ea-321f-4ce2-b349-be490b3a00ff.mp4
 
 ## :rocket: Main Technologies ##
 
